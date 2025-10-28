@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高度経済成長の終焉と保守政権の動揺 - 90年代への転換</title>
+    <!-- Tailwind CSS CDNを読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- カスタム設定 (フォントと色の設定) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Sans+JP:wght@100..900&display=swap');
+        body {
+            font-family: 'Noto Sans JP', 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+        }
+        .card {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 20px;
+        }
+        /* タイムラインの点を装飾 */
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 7px;
+            width: 8px;
+            height: 8px;
+            background-color: #4f46e5; /* Indigo 600 */
+            border-radius: 50%;
+        }
+        /* スムーズなスクロールを有効にする */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- ヘッダー -->
+        <header class="text-center mb-10 p-6 bg-white rounded-xl card border-b-4 border-indigo-600">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-indigo-800 mb-2">
+                💰 高度経済成長の終焉と保守政権の動揺
+            </h1>
+            <p class="text-lg text-gray-600">
+                冷戦終結とバブル崩壊、1980年代末から90年代前半の日本の大転換期
+            </p>
+        </header>
+
+        <!-- 目次ナビゲーション (モバイルで折り返す) -->
+        <nav class="mb-10 p-4 bg-indigo-50 rounded-xl card text-center">
+            <h3 class="font-bold text-indigo-800 mb-2">目次</h3>
+            <div class="flex flex-wrap justify-center gap-3 text-sm">
+                <a href="#section1" class="text-indigo-600 hover:text-indigo-800 hover:underline">時代背景</a>
+                <span class="text-gray-400">|</span>
+                <a href="#section2" class="text-indigo-600 hover:text-indigo-800 hover:underline">国際情勢の変化</a>
+                <span class="text-gray-400">|</span>
+                <a href="#section3" class="text-indigo-600 hover:text-indigo-800 hover:underline">体制の終焉</a>
+                <span class="text-gray-400">|</span>
+                <a href="#section4" class="text-indigo-600 hover:text-indigo-800 hover:underline">まとめ</a>
+            </div>
+        </nav>
+
+        <!-- イントロダクション -->
+        <section id="section1" class="mb-10 p-6 bg-white rounded-xl card">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-indigo-500 pl-3">時代背景：冷戦の終結と日本の経済摩擦</h2>
+            <p class="text-gray-700 leading-relaxed mb-4">
+                1980年代後半、日本は**バブル経済**の絶頂期にありましたが、同時に国際的には大きな変化に直面していました。特に、ソ連のペレストロイカや冷戦終結の動きは、戦後日本の外交・安全保障の前提を揺るがしました。
+            </p>
+            <div class="mt-5 p-4 bg-red-50 border-l-4 border-red-500 rounded-lg">
+                <p class="font-semibold text-red-800">⚠️ 冷戦構造の崩壊とアメリカの要求</p>
+                <ul class="list-disc list-inside mt-2 text-sm text-red-700 space-y-1">
+                    <li>1988年頃：**日米間の経済摩擦**が激化し、「**双子の赤字**」（貿易・財政赤字）を抱えたアメリカから日本への批判が強まる。</li>
+                    <li>1989年：<strong class="font-bold">ベルリンの壁崩壊</strong>。</li>
+                    <li>1991年：ソ連邦が解体され、**冷戦が終結**。これにより「吉田ドクトリン」を基盤とした外交のあり方が問われることになった。</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 政治・経済の転換点 (画像からの情報主体) -->
+        <section id="section2" class="mb-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-5 border-l-4 border-indigo-500 pl-3">1. 国際情勢の変化への対応：湾岸戦争とPKO</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- プラザ合意と経済対応 -->
+                <div class="p-6 bg-yellow-50 rounded-xl card border-t-4 border-yellow-600">
+                    <h3 class="text-xl font-semibold text-yellow-800 mb-3">通貨と貿易問題</h3>
+                    <ul class="list-disc list-inside mt-3 text-sm text-gray-700 space-y-2">
+                        <li>1985年：**プラザ合意**により円高が進行。日本の輸出産業に影響。</li>
+                        <li>1988年：アメリカは日本に**農産物（牛肉・オレンジ）の輸入自由化**を強く迫り、1991年に自由化を決定。</li>
+                        <li>1993年：<strong class="font-bold">ウルグアイ・ラウンド</strong>で米の輸入部分開放を決定（農業政策への影響）。</li>
+                    </ul>
+                </div>
+                <!-- 湾岸戦争と国際貢献 -->
+                <div class="p-6 bg-green-50 rounded-xl card border-t-4 border-green-600">
+                    <h3 class="text-xl font-semibold text-green-800 mb-3">湾岸危機とPKO派遣</h3>
+                    <ul class="list-disc list-inside mt-3 text-sm text-gray-700 space-y-2">
+                        <li>1990年：**イラクのクウェート侵攻**（湾岸危機）が発生。</li>
+                        <li>日本は多国籍軍へ**資金援助**（130億ドル）を行ったが、「人」の貢献がないとして国際社会の批判を受ける。</li>
+                        <li>1992年：**PKO協力法**を制定し、**自衛隊を初めて海外派遣**（カンボジアなど）できる道を開く（海部内閣・宮澤内閣）。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-8 border-gray-300">
+
+        <!-- 55年体制の崩壊 -->
+        <section id="section3" class="mb-10 p-6 bg-white rounded-xl card">
+            <h2 class="text-2xl font-bold text-gray-800 mb-5 border-l-4 border-indigo-500 pl-3">2. 保守政権の動揺と「55年体制」の終焉</h2>
+            <p class="text-gray-700 mb-5">
+                国際情勢の変化に加え、国内の**政治腐敗（汚職事件）**と**国民の政治不信**が、長らく続いた自民党一党優位体制を内部から崩壊させました。
+            </p>
+
+            <div class="space-y-6">
+                <!-- 汚職事件と不信 -->
+                <div class="p-4 bg-red-50 border-l-4 border-red-500 rounded-lg">
+                    <h3 class="font-semibold text-red-800 mb-1">🔴 自民党の腐敗と政治不信</h3>
+                    <ul class="list-disc list-inside mt-2 text-sm text-red-700 space-y-1">
+                        <li class="timeline-item">1988年：**リクルート事件**で、竹下登内閣が支持を失い退陣（消費税導入も一因）。</li>
+                        <li class="timeline-item">1992年：佐川急便事件が発覚し、**金丸信**（自民党副総裁）が辞任に追い込まれるなど、政治資金をめぐる疑惑が噴出。</li>
+                        <li class="timeline-item">これらの汚職事件が、自民党内での**政治改革の遅れ**を決定的なものにした。</li>
+                    </ul>
+                </div>
+
+                <!-- 政権交代の流れ -->
+                <div class="p-4 bg-blue-50 border-l-4 border-blue-500 rounded-lg">
+                    <h3 class="font-semibold text-blue-800 mb-1">🔵 55年体制の終焉 (1993年)</h3>
+                    <ul class="list-disc list-inside mt-2 text-sm text-blue-700 space-y-1">
+                        <li class="timeline-item">1993年6月：**宮澤内閣**に対し、自民党内の改革派（**羽田・小沢グループ**）が離党・野党と連携し**内閣不信任案**を可決。</li>
+                        <li class="timeline-item">1993年7月：総選挙で自民党が単独で**過半数割れ**。</li>
+                        <li class="timeline-item">1993年8月：細川護熙を首班とする**非自民8党派の連立内閣**が誕生。これにより、**1955年から続いた自民党一党優位体制（55年体制）が崩壊**。</li>
+                        <li class="timeline-item">1994年：**小選挙区比例代表並立制**を導入する**政治改革**を実現。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- まとめ -->
+        <section id="section4" class="p-6 bg-indigo-100 rounded-xl card border-t-4 border-indigo-700">
+            <h2 class="text-2xl font-bold text-indigo-800 mb-4">まとめ：冷戦後の日本が直面した課題</h2>
+            <p class="text-gray-700 leading-relaxed mb-3">
+                1990年代前半の出来事は、日本が戦後50年間維持してきた**「経済最優先」**の国策と**「自民党一党優位」**の政治構造が限界を迎えたことを示しました。
+            </p>
+            <ul class="list-disc list-inside text-gray-700 space-y-2">
+                <li>**国際貢献:** 国際社会で経済力に見合った責任（PKO派遣など）を負う必要性に迫られた。</li>
+                <li>**政治改革:** 汚職と停滞を打破するため、選挙制度を含む抜本的な政治の「構造改革」が始まった。</li>
+                <li>この体制の終焉以降、日本は**「失われた30年」**と呼ばれる長期の経済停滞と、**短命政権の時代**へと突入することになります。</li>
+            </ul>
+        </section>
+
+        <!-- フッター -->
+        <footer class="text-center mt-10 p-4 text-gray-500 text-sm border-t border-gray-200">
+            <p>&copy; 2024 日本史概観 - 90年代への転換</p>
+        </footer>
+    </div>
+
+</body>
+</html>
